@@ -1,5 +1,5 @@
 """Exercise the exact Vercel handler class on a local HTTP server."""
-import unittest, threading, json, urllib.request, urllib.error, importlib.util
+import unittest, threading, json, urllib.request, urllib.error
 from http.server import ThreadingHTTPServer
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
